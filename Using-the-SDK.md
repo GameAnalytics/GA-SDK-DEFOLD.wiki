@@ -15,4 +15,4 @@ Once the project dependency has been added the SDK should be ready use from any 
 
 &nbsp;
 
-[**NEXT &nbsp;→**](Initializing)
+[**NEXT &nbsp;→**](About-Events)
