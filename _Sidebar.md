@@ -7,8 +7,7 @@ SETUP
 
 INITIALIZE SDK
 ----------------------------------
-- [Using the SDK](Using-the-SDK)  
-- [Configuration](Configuration)  
+- [Using the SDK](Using-the-SDK)   
 - [Initializing](Initializing)  
 
 ADDING EVENTS
