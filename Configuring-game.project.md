@@ -1,13 +1,41 @@
-The **configuration phase** happens **before initialization** is called. The available configuration options are listed here.
-- build
-- available (allowed) custom dimensions
-- available (allowed) resource currencies
-- available (allowed) resource item types
+The **game.project** file must configured before using the SDK. The available configuration options are listed here.
+- Game Key + Secret Key
+- Build (optional)
+- available (allowed) custom dimensions (optional)
+- available (allowed) resource currencies (optional)
+- available (allowed) resource item types (optional)
+- logging (optional)
+- enable custom user id (optional)
+- enable manual session handling (optional)
 
+Remember to create new section for the SDK in the game.project file:
 
-**Build**
+```
+[gameanalytics]
+```
 
-Build is used to specify the current version of your game. Recommended to use a 3 digit version like [major].[minor].[patch]. Add this to your **game.project** file (open it as a text file and add new section if necessary), notice there is a different entry for each platform:
+####Game Key + Secret Key
+For each platform you need to configure a set of game keys.
+> :information_source:  
+> **game key** is a unique identifier for your game.  
+> **secret key** is used to protect event data from being tampered with as it travels to the GameAnalytics servers. 
+
+Notice there is a specific entry for each platform:
+```
+[gameanalytics]
+game_key_ios = IOS_GAME_KEY
+secret_key_ios = IOS_SECRET_KEY
+game_key_android = ANDROID_GAME_KEY
+secret_key_android = ANDROID_SECRET_KEY
+game_key_html5 = HTML5_GAME_KEY
+secret_key_html5 = HTML5_SECRET_KEY
+game_key_osx = OSX_GAME_KEY
+secret_key_osx = OSX_SECRET_KEY
+```
+
+####Build
+
+Build is used to specify the current version of your game. Recommended to use a 3 digit version like [major].[minor].[patch]. Notice there is a specific entry for each platform:
 ```
 [gameanalytics]
 build_ios = 0.1
