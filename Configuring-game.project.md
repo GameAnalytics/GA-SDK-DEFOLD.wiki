@@ -1,12 +1,11 @@
 The **game.project** file must configured before using the SDK. The available configuration options are listed here.
 - Game Key + Secret Key
 - Build (optional)
-- available (allowed) custom dimensions (optional)
-- available (allowed) resource currencies (optional)
-- available (allowed) resource item types (optional)
-- logging (optional)
-- enable custom user id (optional)
-- enable manual session handling (optional)
+- Custom dimensions (optional)
+- Resource Currency and Item Types (optional)
+- Use custom user id (optional)
+- Use manual session handling (optional)
+- Logging
 
 Remember to create new section for the SDK in the game.project file:
 
@@ -14,7 +13,7 @@ Remember to create new section for the SDK in the game.project file:
 [gameanalytics]
 ```
 
-####Game Key + Secret Key
+#### Game Key + Secret Key
 For each platform you need to configure a set of game keys.
 > :information_source:  
 > **game key** is a unique identifier for your game.  
@@ -33,8 +32,7 @@ game_key_osx = OSX_GAME_KEY
 secret_key_osx = OSX_SECRET_KEY
 ```
 
-####Build
-
+#### Build
 Build is used to specify the current version of your game. Recommended to use a 3 digit version like [major].[minor].[patch]. Notice there is a specific entry for each platform:
 ```
 [gameanalytics]
@@ -44,42 +42,81 @@ build_html5 = 0.1
 build_osx = 0.1
 ```
 
+#### Custom Dimensions
+During gameplay it is possible to set values for 3 different custom dimensions. For each **custom dimension** it is needed specify a whitelist. You cannot set a **custom dimension** value unless it is specified here first.
 
-**User id**
+> :information_source:  
+> For more information about **custom dimensions** go [here](http://www.gameanalytics.com/docs/custom-dimensions).
 
+The dimensions are comma-seperated like shown in the example (remember no space in between each entry):
+```
+[gameanalytics]
+custom_dimensions_01 = ninja,samurai
+custom_dimensions_02 = whale,dolphin
+custom_dimensions_03 = horde,alliance
+```
+
+#### Resource Currency and Item Types
+When submitting resource events you specify a **resource currency** and **resource item type**. It is needed to specify a whitelist for each of these. You cannot submit a resource event using other values than specified here.
+ 
+>:information_source:  
+> Each **resource currency** string should only contain [A-Za-z] characters.
+
+The currencies and item types are comma-seperated like shown in the example (remember no space in between each entry):
+
+```
+[gameanalytics]
+resource_currencies = gold,gems
+resource_item_types = boost,lives
+```
+
+#### Use custom id
 The SDK will use device identifiers when possible on mobile platforms (iOS and Android) or else automatically generate a user id and this is perfectly fine for almost all cases. Sometimes it is useful to supply this user_id manually - for example if you download raw data for processing and need to match your internal user id (could be a database index on your user table) to the data collected through GameAnalytics. 
 
+Note that if you introduce this into a game that is already deployed (using the automatic id) it will start counting existing users as **new users** and your metrics will be affected. Use this from the start of the app lifetime.
 
-Note that if you introduce this into a game that is already deployed (using the automatic id) it will start counting existing users as **new users** and your metrics will be affected. Use this from the start of the app lifetime. 
+> :information_source:  
+> When using custom id you need to remember GameAnalytics will first be fully initialized when you have set the custom id. No events can be sent before GameAnalytics is fully initialized. 
+
+To enable custom user id, add this to the game.project file:
+
+```
+[gameanalytics]
+use_custom_id = 1
+```
+
+To set custom user id in the game call this from your script:
 
 ``` lua
-local gameanalytics = require 'plugin.gameanalytics_v2'
-
 gameanalytics.configureUserId( "my_custom_id" )
 ```
 
-**Specifying allowed values**
+#### Use manual session handling
+To enable manual session handling, add this to the game.project file:
 
-For certain types it is required to define a whitelist containing possible unique values during the configuration phase. When the SDK is being used (after initialization) **only the specified values** will be allowed. **20** values are allowed for each list.
-
-
-> :information_source:
-> Processing many unique dimension values can be taxing for our servers. A few games with a poor implementation can seriously increase our cost and affect stability. Games will be blocked if they submit too many unique dimension values. We have this configuration requirement to guide users into planning what dimension values can be used.
-
-
-``` lua
-local gameanalytics = require 'plugin.gameanalytics_v2'
-
-gameanalytics.configureAvailableResourceCurrencies({"gems", "gold"});
-gameanalytics.configureAvailableResourceItemTypes({"boost", "lives"});
-
-gameanalytics.configureAvailableCustomDimensions01({"ninja", "samurai"});
-gameanalytics.configureAvailableCustomDimensions02({"whale", "dolphin"});
-gameanalytics.configureAvailableCustomDimensions03({"horde", "alliance"});
+```
+[gameanalytics]
+use_manual_session_handling = 1
 ```
 
->:information_source:  
-> Each **resource currency** string should only contain [A-Za-z] characters.  
+To manual enable or disable session handling later on call this:
+
+``` lua
+gameanalytics.setEnabledManualSessionHandling(true)
+```
+
+Read more about sessions [here](Session-Handling) including **manual session handling**.
+
+#### Loggging
+The **info log** will output basic information about what is happening when your game is built for native. The **verbose log** will output the event JSON data that is being sent to the GameAnalytics servers when your game is built for native.
+
+To enable them add this to the game.project file:
+
+```
+[gameanalytics]
+enable_info_log = 1
+enable_verbose_log = 1
+```
 
 &nbsp;
 
