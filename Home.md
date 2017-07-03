@@ -13,5 +13,5 @@ If you have any feedback / questions / bug reports then please do not hesitate t
 
 &nbsp;
 
-[**NEXT &nbsp;→**](Download-and-Installation)
+[**NEXT &nbsp;→**](Installation)
 
