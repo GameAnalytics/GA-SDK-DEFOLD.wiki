@@ -9,11 +9,7 @@ There are 3 phases the SDK will go through.
 
 **Configuration** calls configure settings for the SDK and some will **not** be able to be altered after initialize has been called. Read more about configuration [here](Configuring-game.project).
 
-**Initialize** call will start the SDK and activate the first session.  
-
-The **configuration** and **initialization** steps should be called when the application starts. 
-
-Once step 1 & 2 is done you can add events at different parts of the game code where some relevant action is happening.
+**Initialize** call will start the SDK and activate the first session. The SDK is automatically intialized when the Defold GameAnalytics extension is loaded. It uses the keys set in the game.project file.
 
 Once the project dependency has been added the SDK should be ready use from any lua script in the project.
 
