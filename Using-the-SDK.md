@@ -7,7 +7,7 @@ There are 3 phases the SDK will go through.
 
 &nbsp;
 
-**Configuration** calls configure settings for the SDK and some will **not** be able to be altered after initialize has been called. Read more about configuration [here](test)
+**Configuration** calls configure settings for the SDK and some will **not** be able to be altered after initialize has been called. Read more about configuration [here](Configuring-game.project).
 
 **Initialize** call will start the SDK and activate the first session.  
 
