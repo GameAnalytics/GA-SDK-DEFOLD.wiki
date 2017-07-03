@@ -3,6 +3,7 @@
 SETUP
 ----------------------------------
 - [Installation](Installation)
+- [Configuring game.project](Configuring-game.project)
 
 INITIALIZE SDK
 ----------------------------------
