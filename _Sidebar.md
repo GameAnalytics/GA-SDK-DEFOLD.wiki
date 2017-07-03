@@ -6,6 +6,7 @@ SETUP
 
 INITIALIZE SDK
 ----------------------------------
+- [Using the SDK](Using-the-SDK)  
 - [Configuration](Configuration)  
 - [Initializing](Initializing)  
 
