@@ -8,4 +8,4 @@ https://github.com/GameAnalytics/GA-SDK-DEFOLD/archive/1.0.0.zip
 
 &nbsp;
 
-[**NEXT &nbsp;→**](Using-the-SDK)
+[**NEXT &nbsp;→**](Configuring-game.project)
