@@ -7,7 +7,7 @@ There are 3 phases the SDK will go through.
 
 &nbsp;
 
-**Configuration** calls configure settings for the SDK and some will **not** be able to be altered after initialize has been called.    
+**Configuration** calls configure settings for the SDK and some will **not** be able to be altered after initialize has been called. Read more about configuration [here](test)
 
 **Initialize** call will start the SDK and activate the first session.  
 
@@ -19,4 +19,4 @@ Once the project dependency has been added the SDK should be ready use from any 
 
 &nbsp;
 
-[**NEXT &nbsp;→**](Configuration)
+[**NEXT &nbsp;→**](Initializing)
