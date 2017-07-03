@@ -15,12 +15,7 @@ The **configuration** and **initialization** steps should be called when the app
 
 Once step 1 & 2 is done you can add events at different parts of the game code where some relevant action is happening.
 
-Remember to add the **GameAnalytics** object to the project before you can use the SDK:
-
-1. Right-click on **Object types**
-2. Click on **Insert New Object**
-3. Choose **GameAnalytics** (under Analytics category)
-4. Click on **Insert** 
+Once the project dependency has been added the SDK should be ready use from any lua script in the project.
 
 &nbsp;
 
