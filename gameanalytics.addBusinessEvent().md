@@ -39,7 +39,7 @@ Optional parameters (for Android):
 * **signature** (String): Android IAP signature, must be base64 string, required when using **receipt** read more [here](https://developer.android.com/google/play/billing/billing_reference.html#getBuyIntent)
 
 Optional parameters (for iOS): 
-* **autoFetchReceipt** ([Boolean](http://docs.coronalabs.com/api/type/Boolean.html)): if true auto-fetch receipt
+* **autoFetchReceipt** (Boolean): if true auto-fetch receipt
 
 
 ## Examples
