@@ -20,4 +20,4 @@ gameanalytics.configureUserId( "my_custom_id" )
 ``````
 
 <br><br>
-[**NEXT &nbsp;→**](gameanalytics.initialize())
+[**NEXT &nbsp;→**](gameanalytics.addBusinessEvent())
