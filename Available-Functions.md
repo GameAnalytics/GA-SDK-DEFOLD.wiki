@@ -1,4 +1,4 @@
-Here is a list of available function in the GameAnalytics plugin:
+Here is a list of available function in the GameAnalytics extension:
 
 ##### [gameanalytics.configureAvailableCustomDimensions01()](gameanalytics.configureAvailableCustomDimensions01())
 
