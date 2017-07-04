@@ -40,8 +40,6 @@ You will then need to call **endSession** and **startSession** at the appropriat
 ### endSession()  
 
 ``` lua
-local gameanalytics = require 'plugin.gameanalytics_v2'
-
 gameanalytics.endSession()
 ```
 
@@ -53,8 +51,6 @@ This will end a session if:
 ### startSession()  
 
 ``` lua
-local gameanalytics = require 'plugin.gameanalytics_v2'
-
 gameanalytics.startSession()
 ```
 
