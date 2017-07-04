@@ -7,15 +7,15 @@ Add new business event. Can first be called after [gameanalytics.initialize()](g
 	gameanalytics.addBusinessEvent( options )
 
 #### options <sup>(required)</sup>
-_[Table](http://docs.coronalabs.com/api/type/Table.html)._ Required parameters: 
-* **currency** ([String](http://docs.coronalabs.com/api/type/String.html)): currency code in ISO 4217 format, e.g USD
-* **itemType** ([String](http://docs.coronalabs.com/api/type/String.html)): the type / category of the item
-* **itemId** ([String](http://docs.coronalabs.com/api/type/String.html)): specific item bought 
+_Table._ Required parameters: 
+* **currency** (String): currency code in ISO 4217 format, e.g USD
+* **itemType** (String): the type / category of the item
+* **itemId** (String): specific item bought 
 
 Optional parameters (for both Android iOS):
-* **cartType** ([String](http://docs.coronalabs.com/api/type/String.html)): the game location of the purchase
-* **amount** ([Number](http://docs.coronalabs.com/api/type/Number.html)): amount in **cents** 
-* **receipt** ([String](http://docs.coronalabs.com/api/type/String.html)):
+* **cartType** (String): the game location of the purchase
+* **amount** (Number): amount in **cents** 
+* **receipt** (String):
   * Android:
     * Android IAP receipt, must be a string not encoded to base64 as the Android library will handle the encoding 
     * signature also required when used, read more [here](https://developer.android.com/google/play/billing/billing_reference.html#getBuyIntent)
