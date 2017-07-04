@@ -2,7 +2,7 @@
 
 Enable manual session handling.
 
-This will disable the automatic session stop/start when the app goes to background/foreground and it is then needed to call [gameanalytics.endSession()](gameanalytics.endSession()) & [gameanalytics.startSession()](gameanalytics.startSession()) manually. Remember to call [gameanalytics.endSession()](gameanalytics.endSession()) when the app is going to background. The first session will always be started automatically when [gameanalytics.initialize()](gameanalytics.initialize()) is called.
+This will disable the automatic session stop/start when the app goes to background/foreground and it is then needed to call [gameanalytics.endSession()](gameanalytics.endSession()) & [gameanalytics.startSession()](gameanalytics.startSession()) manually. Remember to call [gameanalytics.endSession()](gameanalytics.endSession()) when the app is going to background. The first session will always be started automatically when SDK is initialized.
 
 
 ### Syntax
