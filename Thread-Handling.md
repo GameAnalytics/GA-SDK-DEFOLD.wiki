@@ -1,0 +1,20 @@
+For the Android platform  almost every piece of this code is run using a dedicated low-priority serial thread queue to avoid UI lag or sudden performance spikes.
+
+The queue will execute each task sequentially. If the SDK add several tasks to the queue then each will be executed in turn. A task could be adding an event or submitting all queued events.
+
+Consider this example with 3 calls.
+
+``` lua
+-- Configure build version
+gameanalytics.configureBuild("alpha 0.1.0")
+-- Initialize
+gameanalytics.initialize("12341234123412341234123412341234", "1234123412341234123412341234123412341234");
+-- Add Design event
+gameanalytics.addDesignEvent("Some:Event")
+``` 
+
+The configureBuild is required to be called **before initialize** is completely finished. The design event call is required **after initialise** is finished. The queuing will make sure that each task is completely finished before proceeding to the next one.
+
+&nbsp;
+
+[**NEXT &nbsp;→**](There-is-more!)
