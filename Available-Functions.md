@@ -1,5 +1,7 @@
 Here is a list of available function in the GameAnalytics extension:
 
+##### [gameanalytics.configureUserId()](gameanalytics.configureUserId())
+
 ##### [gameanalytics.addBusinessEvent()](gameanalytics.addBusinessEvent())
 
 ##### [gameanalytics.addResourceEvent()](gameanalytics.addResourceEvent())
