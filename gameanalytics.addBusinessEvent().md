@@ -1,6 +1,6 @@
 ### Overview
 
-Add new business event. Can first be called after [gameanalytics.initialize()](gameanalytics.initialize()) is called.
+Add new business event.
 
 ### Syntax
 
