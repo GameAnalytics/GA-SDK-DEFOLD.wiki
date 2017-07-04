@@ -1,6 +1,6 @@
 The SDK is designed to be as silent as possible and use very few resources. You will therefore not get much information by default in your development console.  
 
-We have 2 different debug log types that can be enabled / disabled (at any time or during [configuration]()).
+We have 2 different debug log types that can be enabled / disabled (at any time or during [configuration](Configuring-game.project)).
 * info log
 * verbose log
 
