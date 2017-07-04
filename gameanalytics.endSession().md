@@ -18,4 +18,4 @@ gameanalytics.endSession()
 ``````
 
 <br><br>
-[**NEXT &nbsp;→**](Available Functions)
+[**NEXT &nbsp;→**](Available-Functions)
