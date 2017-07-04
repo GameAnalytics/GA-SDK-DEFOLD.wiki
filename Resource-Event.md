@@ -6,8 +6,6 @@ Resource events are used to register the flow of your in-game economy (virtual c
 
 **Source** (add) Gem currency from an in-app purchase.
 ``` lua
-local gameanalytics = require 'plugin.gameanalytics_v2'
-
 gameanalytics.addResourceEvent {
     flowType = "Source",
     currency = "Gems",
@@ -19,8 +17,6 @@ gameanalytics.addResourceEvent {
 
 **Sink** (subtract) Gem currency to buy an item.
 ``` lua
-local gameanalytics = require 'plugin.gameanalytics_v2'
-
 gameanalytics.addResourceEvent {
     flowType = "Sink",
     currency = "Gems",
@@ -32,8 +28,6 @@ gameanalytics.addResourceEvent {
 
 **Sink** (subtract) Gem currency to **Source** (buy) some amount of another virtual currency (BeamBooster).
 ``` lua
-local gameanalytics = require 'plugin.gameanalytics_v2'
-
 gameanalytics.addResourceEvent {
     flowType = "Sink",
     currency = "Gems",
@@ -52,8 +46,6 @@ gameanalytics.addResourceEvent {
 
 **Sink** (subtract) 3 BeamBooster currency that were used during a level.
 ``` lua
-local gameanalytics = require 'plugin.gameanalytics_v2'
-
 gameanalytics.addResourceEvent {
     flowType = "Sink",
     currency = "BeamBooster",
