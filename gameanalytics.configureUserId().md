@@ -1,6 +1,6 @@
 ### Overview
 
-Set a custom unique user_id identifying the user. Can only be used when custom user id has been enabled during [configuration]().
+Set a custom unique user_id identifying the user. Can only be used when custom user id has been enabled during [configuration](Configuring-game.project).
 
 
 ### Syntax
