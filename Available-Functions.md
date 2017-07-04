@@ -1,21 +1,5 @@
 Here is a list of available function in the GameAnalytics extension:
 
-##### [gameanalytics.configureAvailableCustomDimensions01()](gameanalytics.configureAvailableCustomDimensions01())
-
-##### [gameanalytics.configureAvailableCustomDimensions02()](gameanalytics.configureAvailableCustomDimensions02())
-
-##### [gameanalytics.configureAvailableCustomDimensions03()](gameanalytics.configureAvailableCustomDimensions03())
-
-##### [gameanalytics.configureAvailableResourceCurrencies()](gameanalytics.configureAvailableResourceCurrencies())
-
-##### [gameanalytics.configureAvailableResourceItemTypes()](gameanalytics.configureAvailableResourceItemTypes())
-
-##### [gameanalytics.configureBuild()](gameanalytics.configureBuild())
-
-##### [gameanalytics.configureUserId()](gameanalytics.configureUserId())
-
-##### [gameanalytics.initialize()](gameanalytics.initialize())
-
 ##### [gameanalytics.addBusinessEvent()](gameanalytics.addBusinessEvent())
 
 ##### [gameanalytics.addResourceEvent()](gameanalytics.addResourceEvent())
