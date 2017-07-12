@@ -4,6 +4,7 @@ SETUP
 ----------------------------------
 - [Installation](Installation)
 - [Configuring game.project](Configuring-game.project)
+- [Setup for HTML5](Setup-for-HTML5)
 
 INITIALIZE SDK
 ----------------------------------
