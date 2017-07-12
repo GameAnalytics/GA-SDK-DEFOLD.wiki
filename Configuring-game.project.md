@@ -120,4 +120,4 @@ enable_verbose_log = 1
 
 &nbsp;
 
-[**NEXT &nbsp;→**](Using-the-SDK)
+[**NEXT &nbsp;→**](Setup-for-HTML5)
