@@ -42,7 +42,7 @@ gameanalytics.addResourceEvent {
     itemType = "Gems",
     itemId = "BeamBooster5Pack"
 }
-````
+```
 
 **Sink** (subtract) 3 BeamBooster currency that were used during a level.
 ``` lua
