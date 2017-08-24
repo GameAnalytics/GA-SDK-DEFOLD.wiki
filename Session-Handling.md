@@ -25,8 +25,6 @@ It will then handle session end and start based on the events on that single act
 If your game does have multiple activities (or you just want to be in control when to start and end sessions) you can enable/disable manual session handling by calling this at any given time:
 
 ``` lua
-local gameanalytics = require 'plugin.gameanalytics_v2'
-
 gameanalytics.setEnabledManualSessionHandling(true)
 ```
 
